@@ -1,0 +1,20 @@
+body{
+  background-color: firebrick;
+  color: white;
+  font-size: medium;
+  
+  
+}
+header{
+  color: pink;
+  font-size: large;
+  
+}
+p{
+  color: purple;
+  font-size: large;
+}
+footer{
+  color: dodgerblue;
+  font-size: small;
+}
